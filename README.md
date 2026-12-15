@@ -1,4 +1,4 @@
-# 期末提交材料
+# deepseek-factor-replication
 
 课程《案例实务分析》期末报告附件：代码与结果。
 
@@ -10,8 +10,7 @@
 ## 目录结构
 
 ```
-期末提交材料/
-├─ 代码与结果汇总.docx      代码全文、运行说明、全部结果图与结果表
+deepseek-factor-replication/
 ├─ code/                    分析代码
 │  ├─ common.py             公共函数：数据读取、截面处理、绩效计算、绘图
 │  ├─ operators.py          因子算子与研报 29 支因子表达式
